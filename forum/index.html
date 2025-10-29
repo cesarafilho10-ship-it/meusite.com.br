@@ -1,0 +1,25 @@
+<?php
+session_start();
+$topicos = simplexml_load_file9("topicos.xml");
+?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>FORUM DE DISCUÇÃO</h1>
+    <nav>
+        <a href="cadastro.php">Cadastrar</a>
+        <a href="login.php">Login</a>
+        <A href="criar_topico.php">Criar topico </A>
+    </nav>
+    <hr>
+    <h2>topicos</h2>
+    <ul>
+        <?php
+    </ul>
+</body>
+</html>

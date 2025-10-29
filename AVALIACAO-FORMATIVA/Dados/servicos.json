@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "cliente": "Carlos Pereira",
+    "sabor": "Calabresa",
+    "tamanho": "Grande",
+    "valor": 55.00
+  },
+  {
+    "id": 2,
+    "cliente": "Ana Souza",
+    "sabor": "Margherita",
+    "tamanho": "Média",
+    "valor": 42.50
+  }
+]

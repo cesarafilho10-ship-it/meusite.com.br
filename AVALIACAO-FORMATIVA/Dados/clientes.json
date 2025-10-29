@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "nome": "Carlos Pereira",
+    "telefone": "(11) 99888-2233",
+    "endereco": "Rua das Oliveiras, 123"
+  },
+  {
+    "id": 2,
+    "nome": "Ana Souza",
+    "telefone": "(21) 97777-4455",
+    "endereco": "Av. Brasil, 456"
+  }
+]
